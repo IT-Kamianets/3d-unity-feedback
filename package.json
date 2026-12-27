@@ -3,7 +3,7 @@
   "version": "0.1.1",
   "displayName": "Unity Feedback",
   "description": "Cheap visual feedback for fights, made from primitives: flashes and expanding rings, warnings on the floor, and a small health bar above a character.",
-  "unity": "6000.6",
+  "unity": "6000.7",
   "dependencies": {
     "com.itkamianets.3d-unity-combat": "0.3.0"
   },
