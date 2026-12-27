@@ -5,7 +5,7 @@ Unity primitives so it needs no art: growing rings and slashes, floor warnings, 
 above a character. What an effect means and when it plays is the game's business; a game with real art replaces
 these and the gameplay does not change. Namespace `ITKamianets.Engine.Feedback`, one Runtime assembly
 `ITKamianets.Engine.Feedback` (references `ITKamianets.Engine.Combat`). There is no `Editor/` or `Tests/` folder.
-Depends on `3d-unity-combat` (declared in `package.json`). Unity 6000.6. Version in `package.json`.
+Depends on `3d-unity-combat` (declared in `package.json`). Unity 6000.7. Version in `package.json`.
 
 ## Public API by file
 
@@ -44,7 +44,7 @@ Depends on `3d-unity-combat` (declared in `package.json`). Unity 6000.6. Version
 
 CI does not run Unity (no license): C# is not compiled and `Tests/` do not run there. CI checks the changeset,
 `package.json`, the `.meta` pairs and the release step. Compile and run the Test Runner (EditMode and PlayMode)
-in Unity 6000.6 before opening a pull request and say so in it.
+in Unity 6000.7 before opening a pull request and say so in it.
 
 ## Releasing
 
